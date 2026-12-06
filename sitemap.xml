@@ -136,7 +136,7 @@
     <lastmod>2026-06-15T17:25:52+08:00</lastmod>
   </url><url>
     <loc>https://ustc-ac.github.io/datasets/</loc>
-    <lastmod>2026-04-02T14:57:57+08:00</lastmod>
+    <lastmod>2026-12-06T00:00:00+08:00</lastmod>
   </url><url>
     <loc>https://ustc-ac.github.io/datasets/vacd/</loc>
     <lastmod>2026-04-02T14:57:57+08:00</lastmod>
@@ -1227,5 +1227,9 @@
     <loc>https://ustc-ac.github.io/author/yunes-al-dhabi/</loc>
   </url><url>
     <loc>https://ustc-ac.github.io/author/yunes-al-dhabi/</loc>
+  </url>
+  <url>
+    <loc>https://ustc-ac.github.io/datasets/rh26-nvb/</loc>
+    <lastmod>2026-12-06T00:00:00+08:00</lastmod>
   </url>
 </urlset>
