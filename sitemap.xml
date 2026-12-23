@@ -19,18 +19,39 @@
     <lastmod>2021-06-30T20:55:52+08:00</lastmod>
   </url><url>
     <loc>https://ustc-ac.github.io/authors/</loc>
-    <lastmod>2026-09-19T17:25:52+08:00</lastmod>
+    <lastmod>2026-12-23T13:17:16+08:00</lastmod>
+  </url><url>
+    <loc>https://ustc-ac.github.io/author/jiahe-wang/</loc>
+    <lastmod>2026-12-23T13:17:16+08:00</lastmod>
   </url><url>
     <loc>https://ustc-ac.github.io/post/</loc>
-    <lastmod>2026-09-19T17:25:52+08:00</lastmod>
+    <lastmod>2026-12-23T13:17:16+08:00</lastmod>
   </url><url>
-    <loc>https://ustc-ac.github.io/post/2026-siggraphasia-one/</loc>
-    <lastmod>2026-09-19T17:25:52+08:00</lastmod>
+    <loc>https://ustc-ac.github.io/post/2027-aaai-one/</loc>
+    <lastmod>2026-12-23T13:17:16+08:00</lastmod>
   </url><url>
     <loc>https://ustc-ac.github.io/author/shangfei-wang/</loc>
-    <lastmod>2026-09-19T17:25:52+08:00</lastmod>
+    <lastmod>2026-12-23T13:17:16+08:00</lastmod>
+  </url><url>
+    <loc>https://ustc-ac.github.io/author/tong-pan/</loc>
+    <lastmod>2026-12-23T13:17:16+08:00</lastmod>
   </url><url>
     <loc>https://ustc-ac.github.io/</loc>
+    <lastmod>2026-12-23T13:17:16+08:00</lastmod>
+  </url><url>
+    <loc>https://ustc-ac.github.io/author/xuandong-huang/</loc>
+    <lastmod>2026-12-23T13:17:16+08:00</lastmod>
+  </url><url>
+    <loc>https://ustc-ac.github.io/author/yadong-liu/</loc>
+    <lastmod>2026-12-23T13:17:16+08:00</lastmod>
+  </url><url>
+    <loc>https://ustc-ac.github.io/datasets/</loc>
+    <lastmod>2026-12-06T00:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://ustc-ac.github.io/datasets/rh26nvb/</loc>
+    <lastmod>2026-12-06T00:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://ustc-ac.github.io/post/2026-siggraphasia-one/</loc>
     <lastmod>2026-09-19T17:25:52+08:00</lastmod>
   </url><url>
     <loc>https://ustc-ac.github.io/author/zhenjie-liu/</loc>
@@ -102,16 +123,10 @@
     <loc>https://ustc-ac.github.io/author/binyan-chen/</loc>
     <lastmod>2026-06-27T17:25:52+08:00</lastmod>
   </url><url>
-    <loc>https://ustc-ac.github.io/author/tong-pan/</loc>
-    <lastmod>2026-06-27T17:25:52+08:00</lastmod>
-  </url><url>
     <loc>https://ustc-ac.github.io/post/award-2026-adodas/</loc>
     <lastmod>2026-06-27T17:25:52+08:00</lastmod>
   </url><url>
     <loc>https://ustc-ac.github.io/author/xin-yun/</loc>
-    <lastmod>2026-06-27T17:25:52+08:00</lastmod>
-  </url><url>
-    <loc>https://ustc-ac.github.io/author/yadong-liu/</loc>
     <lastmod>2026-06-27T17:25:52+08:00</lastmod>
   </url><url>
     <loc>https://ustc-ac.github.io/post/talk-2026-smart-wellbeing/</loc>
@@ -134,9 +149,6 @@
   </url><url>
     <loc>https://ustc-ac.github.io/post/2026-mm-one/</loc>
     <lastmod>2026-06-15T17:25:52+08:00</lastmod>
-  </url><url>
-    <loc>https://ustc-ac.github.io/datasets/</loc>
-    <lastmod>2026-12-06T00:00:00+08:00</lastmod>
   </url><url>
     <loc>https://ustc-ac.github.io/datasets/vacd/</loc>
     <lastmod>2026-04-02T14:57:57+08:00</lastmod>
@@ -252,9 +264,6 @@
     <loc>https://ustc-ac.github.io/tag/video-emotional-content-analysis/</loc>
     <lastmod>2025-07-11T17:53:00+08:00</lastmod>
   </url><url>
-    <loc>https://ustc-ac.github.io/author/xuandong-huang/</loc>
-    <lastmod>2025-07-11T17:53:00+08:00</lastmod>
-  </url><url>
     <loc>https://ustc-ac.github.io/author/yuzhe-zhou/</loc>
     <lastmod>2025-07-11T17:53:00+08:00</lastmod>
   </url><url>
@@ -311,9 +320,6 @@
   </url><url>
     <loc>https://ustc-ac.github.io/author/xin-li/</loc>
     <lastmod>2024-07-25T17:53:00+08:00</lastmod>
-  </url><url>
-    <loc>https://ustc-ac.github.io/author/jiahe-wang/</loc>
-    <lastmod>2024-06-23T15:33:52+00:00</lastmod>
   </url><url>
     <loc>https://ustc-ac.github.io/author/jialin-gui/</loc>
     <lastmod>2024-06-23T15:33:52+00:00</lastmod>
@@ -1227,9 +1233,5 @@
     <loc>https://ustc-ac.github.io/author/yunes-al-dhabi/</loc>
   </url><url>
     <loc>https://ustc-ac.github.io/author/yunes-al-dhabi/</loc>
-  </url>
-  <url>
-    <loc>https://ustc-ac.github.io/datasets/rh26nvb/</loc>
-    <lastmod>2026-12-06T00:00:00+08:00</lastmod>
   </url>
 </urlset>

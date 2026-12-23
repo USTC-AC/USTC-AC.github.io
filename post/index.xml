@@ -5,12 +5,22 @@
     <link>https://ustc-ac.github.io/post/</link>
       <atom:link href="https://ustc-ac.github.io/post/index.xml" rel="self" type="application/rss+xml" />
     <description>Latest News</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Sat, 19 Sep 2026 17:25:52 +0800</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Wed, 23 Dec 2026 13:17:16 +0800</lastBuildDate>
     <image>
       <url>https://ustc-ac.github.io/media/icon_huc3da470f1a231b6fd15916059be12d5d_66382_512x512_fill_lanczos_center_2.png</url>
       <title>Latest News</title>
       <link>https://ustc-ac.github.io/post/</link>
     </image>
+    
+    <item>
+      <title>RobHead-JEPA accepted at AAAI 2027</title>
+      <link>https://ustc-ac.github.io/post/2027-aaai-one/</link>
+      <pubDate>Wed, 23 Dec 2026 13:17:16 +0800</pubDate>
+      <guid>https://ustc-ac.github.io/post/2027-aaai-one/</guid>
+      <description>&lt;p&gt;Our paper “RobHead-JEPA: Learning Physically-Feasible Latent Representation for Robot Head Non-Verbal Behavior” has been accepted at AAAI 2027.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Authors on OpenReview:&lt;/strong&gt; &lt;em&gt;&lt;a href=&#34;https://openreview.net/profile?id=~Jiahe_Wang1&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Jiahe Wang&lt;/a&gt;, &lt;a href=&#34;https://openreview.net/profile?id=~Tong_Pan3&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Tong Pan&lt;/a&gt;, &lt;a href=&#34;https://openreview.net/profile?id=~Yadong_Liu4&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Yadong Liu&lt;/a&gt;, &lt;a href=&#34;https://openreview.net/profile?id=~Xuandong_Huang1&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Xuandong Huang&lt;/a&gt;, and &lt;a href=&#34;https://openreview.net/profile?id=~Shangfei_Wang1&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Shangfei Wang&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://openreview.net/pdf?id=w2lxZN3xqH&#34; title=&#34;Download PDF&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;img src=&#34;https://openreview.net/images/pdf_icon_blue.svg&#34; width=&#34;18&#34; height=&#34;18&#34; style=&#34;display: inline-block; vertical-align: middle;&#34; alt=&#34;&#34;&gt; Download PDF&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     
     <item>
       <title>One of our work is accepted by SIGGRAPH Asia 2026!</title>
