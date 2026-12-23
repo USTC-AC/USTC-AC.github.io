@@ -5,12 +5,47 @@
     <link>https://ustc-ac.github.io/author/tong-pan/</link>
       <atom:link href="https://ustc-ac.github.io/author/tong-pan/index.xml" rel="self" type="application/rss+xml" />
     <description>Tong Pan</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Wed, 23 Dec 2026 13:17:16 +0800</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Wed, 23 Dec 2026 19:13:25 +0800</lastBuildDate>
     <image>
       <url>https://ustc-ac.github.io/author/tong-pan/avatar_hu6fe5bbf12b0a749e3496c776260b7df8_47074_270x270_fill_q75_lanczos_center.jpg</url>
       <title>Tong Pan</title>
       <link>https://ustc-ac.github.io/author/tong-pan/</link>
     </image>
+    
+    <item>
+      <title>USTC-AC takes third place in Track 2 of the ACM MM 2026 IPVG Challenge</title>
+      <link>https://ustc-ac.github.io/post/award-2026-ipvg/</link>
+      <pubDate>Wed, 23 Dec 2026 19:13:25 +0800</pubDate>
+      <guid>https://ustc-ac.github.io/post/award-2026-ipvg/</guid>
+      <description>&lt;p&gt;Our team won the &lt;strong&gt;Third Place Award&lt;/strong&gt; in the Sequential Action Identity-Preserving Video Generation track at ACM Multimedia 2026.&lt;/p&gt;
+&lt;p&gt;Congratulations to &lt;a href=&#34;https://ustc-ac.github.io/author/zhenjie-liu/&#34;&gt;Zhenjie Liu&lt;/a&gt;, &lt;a href=&#34;https://ustc-ac.github.io/author/binyan-chen/&#34;&gt;Binyan Chen&lt;/a&gt;, &lt;a href=&#34;https://ustc-ac.github.io/author/hao-chen/&#34;&gt;Hao Chen&lt;/a&gt;, &lt;a href=&#34;https://ustc-ac.github.io/author/tong-pan/&#34;&gt;Tong Pan&lt;/a&gt;, and &lt;a href=&#34;https://ustc-ac.github.io/author/shangfei-wang/&#34;&gt;Shangfei Wang&lt;/a&gt;!&lt;/p&gt;
+&lt;p&gt;For Track 2 of the &lt;a href=&#34;https://hidream-ai.github.io/ipvg-challenge-2026.github.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Identity-Preserving Video Generation (IPVG) Challenge&lt;/a&gt;, teams received reference images and a timeline of actions. Their task was to generate a video in which the subject remains recognizable while performing each action at the specified time.&lt;/p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;ACM Multimedia 2026 Third Place Award certificate for USTC-AC in Track 2 of the Identity-Preserving Video Generation Challenge&#34; srcset=&#34;
+               /post/award-2026-ipvg/featured_huc7ad36ca2cc52a7ef3d0e817011572f6_761650_d812203a4c82c5fed0f6dbc9eb2f86df.png 400w,
+               /post/award-2026-ipvg/featured_huc7ad36ca2cc52a7ef3d0e817011572f6_761650_35e8da985a2ae304fe6df530f29dde89.png 760w,
+               /post/award-2026-ipvg/featured_huc7ad36ca2cc52a7ef3d0e817011572f6_761650_1200x1200_fit_lanczos_2.png 1200w&#34;
+               src=&#34;https://ustc-ac.github.io/post/award-2026-ipvg/featured_huc7ad36ca2cc52a7ef3d0e817011572f6_761650_d812203a4c82c5fed0f6dbc9eb2f86df.png&#34;
+               width=&#34;760&#34;
+               height=&#34;542&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;</description>
+    </item>
     
     <item>
       <title>RobHead-JEPA accepted at AAAI 2027</title>
